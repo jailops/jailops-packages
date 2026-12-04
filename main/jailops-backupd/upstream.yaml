@@ -4,7 +4,7 @@ repo: jailops/jailops
 tag_prefix: v
 tarball: https://api.github.com/repos/${repo}/tarball/${tag}
 strip_components: 1
-sha256: 30ac9164e85c0d52a57d9b946e5fa599d8778d251c4a164158a82b1b7a43b83c
+sha256: 82033777587bd41b86bdfbcf4c68ab8ccdb7ac630ce819a43df07e5e0689ae09
 token_env:
 # the backup node console is embedded in jailops-backupd (web/apps.json: backup -> internal/backupui)
 prebuild: jailops-web:backup jailops-share
