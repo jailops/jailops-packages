@@ -5,6 +5,6 @@ repo: unidoc/unisupply
 tag_prefix: v
 tarball: https://github.com/${repo}/archive/refs/tags/${tag}.tar.gz
 strip_components: 1
-sha256: 2f0b112a071fd95b7c9794177d678f0c0bc685d1b677cde0ad4f0d90ab5c635c
+sha256: 881519424471530a3c9692ae51f5c0d1ad0cf95ba030297e2d500bbf4877791f
 token_env:
 prebuild:
