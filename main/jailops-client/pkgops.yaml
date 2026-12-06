@@ -1,5 +1,5 @@
 name: jailops-client
-version: 0.9.6
+version: 0.9.7
 origin: jailops/jailops-client
 comment: JailOps command line client and fleet tool
 desc: |
