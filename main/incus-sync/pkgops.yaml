@@ -1,5 +1,5 @@
 name: incus-sync
-version: 0.2.0
+version: 0.3.0
 origin: jailops/incus-sync
 comment: Declarative GitOps fleet manager for Incus (client of remote Incus hosts)
 desc: |
