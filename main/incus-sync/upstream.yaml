@@ -4,6 +4,6 @@ repo: unidoc/incus-sync
 tag_prefix: v
 tarball: https://github.com/${repo}/archive/refs/tags/${tag}.tar.gz
 strip_components: 1
-sha256: f8fd4ab8fcb960874a220518b99b6f3a1bd4ac674df8fbdc3062d9a59cbc5905   # sha512 equals the APKBUILD's
+sha256: c8812eea458c85153b140cb2cad936a9a6577fb0f44d98a2fb49414432c6bb74
 token_env:
 prebuild:
